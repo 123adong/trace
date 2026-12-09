@@ -182,7 +182,7 @@ function verify(file) {
     console.error(`MISSING receipts in audit table: ${missing.join(', ')}`);
     process.exit(1);
   }
-  console.log('OK — every cited receipt has an audit row');
+  console.log('OK - every cited receipt has an audit row');
 }
 
 run().catch((e) => {
