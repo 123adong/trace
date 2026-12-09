@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jupiter — TRACE</title>
+<style>
+  :root{--fg:#111827;--muted:#6b7280;--line:#e5e7eb;--bg:#ffffff;--soft:#f9fafb}
+  *{box-sizing:border-box}
+  body{margin:0;font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--fg);background:var(--bg)}
+  .wrap{max-width:1000px;margin:0 auto;padding:32px 20px 80px}
+  header{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:28px}
+  h1{margin:0 0 4px;font-size:26px;letter-spacing:-.02em}
+  .addr{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--muted);word-break:break-all}
+  .plane{display:inline-block;font-size:11px;border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:var(--muted);margin-top:6px}
+  .verdict{text-align:right}
+  .vl{font-size:26px;font-weight:700;letter-spacing:-.02em}
+  .vw{font-size:13px;color:var(--muted)}
+  .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:32px}
+  .fact{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .fact .k{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:4px}
+  .fact .v{font-size:18px;font-weight:600;font-variant-numeric:tabular-nums}
+  h2{font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:36px 0 14px}
+  .signal{border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:10px}
+  .sev{font-size:11px;font-weight:700;letter-spacing:.08em}
+  .claim{font-weight:600;margin:3px 0 4px}
+  .ev{font-size:14px;color:#374151}
+  .rc{margin-top:8px;font-size:12px}
+  .rc a{display:inline-block;font-family:ui-monospace,Menlo,monospace;color:#2563eb;text-decoration:none;border:1px solid #dbeafe;background:#eff6ff;border-radius:5px;padding:1px 6px;margin-right:4px}
+  .rc a:hover{background:#dbeafe}
+  .muted{color:var(--muted)}
+  ul.notes{margin:0;padding-left:18px;font-size:14px}
+  ul.notes li{margin-bottom:5px}
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);background:var(--soft)}
+  .mono{font-family:ui-monospace,Menlo,monospace;word-break:break-all}
+  .lead{font-size:15px;font-weight:600;margin:0 0 10px}
+  .plane-note{font-size:13px;color:var(--muted);background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:-16px 0 8px}
+  footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+  .badge{display:inline-block;font-size:11px;background:#111827;color:#fff;border-radius:5px;padding:2px 8px;margin-left:8px;vertical-align:middle}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Jupiter <span class="muted">JUP</span><span class="badge">TRACE</span></h1>
+      <div class="addr">JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN</div>
+      <div class="plane">data plane: onchain</div>
+    </div>
+    <div class="verdict">
+      <div class="vl" style="color:#059669">PROCEED</div>
+      <div class="vw">no high or medium signals</div>
+    </div>
+  </header>
+
+  <div class="facts"><div class="fact"><div class="k">Price</div><div class="v">$0.1981</div></div><div class="fact"><div class="k">FDV</div><div class="v">$1.36B</div></div><div class="fact"><div class="k">24h volume</div><div class="v">$2.42M</div></div><div class="fact"><div class="k">Turnover</div><div class="v">0.81x</div></div><div class="fact"><div class="k">Liquidity</div><div class="v">$2.99M</div></div><div class="fact"><div class="k">Liquidity / FDV</div><div class="v">0.22%</div></div><div class="fact"><div class="k">Top-10 holders</div><div class="v">64.70%</div></div><div class="fact"><div class="k">Oldest pool</div><div class="v">1035.1d</div></div><div class="fact"><div class="k">mint authority</div><div class="v">no</div></div><div class="fact"><div class="k">freeze authority</div><div class="v">no</div></div><div class="fact"><div class="k">honeypot flag</div><div class="v">unknown</div></div><div class="fact"><div class="k">GT trust score</div><div class="v">89.6</div></div><div class="fact"><div class="k">developer holding</div><div class="v">0.00%</div></div><div class="fact"><div class="k">holders</div><div class="v">824824</div></div><div class="fact"><div class="k">pools indexed</div><div class="v">20</div></div><div class="fact"><div class="k">1h change</div><div class="v">0.00%</div></div><div class="fact"><div class="k">24h change</div><div class="v">-0.56%</div></div></div>
+  
+
+  
+
+  <section>
+    <h2>Signals</h2>
+    
+      <div class="signal" style="border-left:4px solid #2563eb;background:#eff6ff">
+        <div class="sev" style="color:#2563eb">INFO</div>
+        <div class="claim">Mint authority has been revoked — supply is fixed</div>
+        <div class="ev">mint_authority = &quot;no&quot;</div>
+        <div class="rc"><a href="#r001">r001</a></div>
+      </div>
+      <div class="signal" style="border-left:4px solid #2563eb;background:#eff6ff">
+        <div class="sev" style="color:#2563eb">INFO</div>
+        <div class="claim">Freeze authority has been revoked</div>
+        <div class="ev">freeze_authority = &quot;no&quot;</div>
+        <div class="rc"><a href="#r001">r001</a></div>
+      </div>
+      <div class="signal" style="border-left:4px solid #2563eb;background:#eff6ff">
+        <div class="sev" style="color:#2563eb">INFO</div>
+        <div class="claim">Honeypot status not asserted by the data provider</div>
+        <div class="ev">is_honeypot = &quot;unknown&quot; — recorded as an absent check, not a pass</div>
+        <div class="rc"><a href="#r001">r001</a></div>
+      </div>
+      <div class="signal" style="border-left:4px solid #2563eb;background:#eff6ff">
+        <div class="sev" style="color:#2563eb">INFO</div>
+        <div class="claim">DEX liquidity is a small share of valuation — expected for a large cap, most volume sits on CEX</div>
+        <div class="ev">aggregate liquidity/FDV = 0.22% on FDV $1.36B</div>
+        <div class="rc"><a href="#r002">r002</a></div>
+      </div>
+      <div class="signal" style="border-left:4px solid #2563eb;background:#eff6ff">
+        <div class="sev" style="color:#2563eb">INFO</div>
+        <div class="claim">Top-10 concentration is high but consistent with exchange custody</div>
+        <div class="ev">top-10 share = 64.70% — 2 address(es) hold &gt;15% each, which usually means exchange or treasury custody rather than one actor</div>
+        <div class="rc"><a href="#r001">r001</a></div>
+      </div>
+  </section>
+
+  <section><h2>Notes</h2><ul class="notes"><li>Name: <strong>Jupiter</strong> (JUP), decimals 6</li><li>Mint: <code>JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN</code></li><li>CoinGecko id: <code>jupiter-exchange-solana</code></li><li>Categories: Perpetuals Platforms</li><li>Holder snapshot: 2026-12-09T03:24:16Z</li><li>Data plane: <strong>onchain</strong> (API key) — security flags + DEX liquidity + holder distribution</li></ul></section>
+
+  <section>
+    <h2>Source audit trail</h2>
+    <table>
+      <thead><tr><th>receipt</th><th>request</th><th>status</th><th>body sha256</th><th>fetched</th></tr></thead>
+      <tbody><tr id="r001">
+        <td class="mono">r001</td>
+        <td class="mono">GET /onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/info</td>
+        <td>200</td>
+        <td class="mono" title="111fcbe6505c28cf0bc1fa641c375df8062e1a02c12079c4d346ed857a726875">111fcbe6505c28cf…</td>
+        <td>2026-12-09T03:26:00.863Z</td>
+      </tr><tr id="r002">
+        <td class="mono">r002</td>
+        <td class="mono">GET /onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?page=1</td>
+        <td>200</td>
+        <td class="mono" title="600d5d14ff70b4673bb6289d829b81e97c65bc02f0c127b192149af7fefed416">600d5d14ff70b467…</td>
+        <td>2026-12-09T03:26:01.474Z</td>
+      </tr><tr id="r003">
+        <td class="mono">r003</td>
+        <td class="mono">GET /onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/top_holders</td>
+        <td>200</td>
+        <td class="mono" title="9cb594ab3a73ff349ecc8b9274428a544b7b4d62bbf61e2ec3b11327e119bb44">9cb594ab3a73ff34…</td>
+        <td>2026-12-09T03:26:01.673Z</td>
+      </tr></tbody>
+    </table>
+  </section>
+
+  <footer>
+    Every number in this report is bound to a receipt above. Data that could not be fetched is reported as
+    <span class="mono">n/a</span> or <span class="mono">UNKNOWN</span> — never as zero.
+    Source: CoinGecko API. Generated 2026-12-09T03:26:01.674Z.
+  </footer>
+</div>
+</body>
+</html>

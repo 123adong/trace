@@ -1,0 +1,19 @@
+{
+  "name": "trace",
+  "version": "1.0.0",
+  "description": "Grounded token intelligence for Solana — every number carries a receipt.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "memo": "node src/index.js memo",
+    "move": "node src/index.js move",
+    "demo": "node src/index.js demo",
+    "mock": "node src/index.js demo --mock"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "keywords": ["solana", "coingecko", "ai-agents", "due-diligence", "provenance"],
+  "license": "MIT"
+}
